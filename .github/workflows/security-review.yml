@@ -9,7 +9,7 @@ on:
 
 jobs:
   security:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, pc-linux]
     env:
       HAS_CLAUDE_KEY: ${{ secrets.CLAUDE_API_KEY != '' }}
     steps:
